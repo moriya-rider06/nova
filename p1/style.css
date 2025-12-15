@@ -1,0 +1,37 @@
+* {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+}
+
+.hero {
+  height: 100vh;
+  background: linear-gradient(120deg, #0f2027, #203a43, #2c5364);
+  color: white;
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  padding: 20px 50px;
+}
+
+nav ul {
+  display: flex;
+  gap: 20px;
+  list-style: none;
+}
+
+.hero-content {
+  text-align: center;
+  margin-top: 150px;
+}
+
+button {
+  padding: 12px 25px;
+  border: none;
+  background: #00c6ff;
+  color: white;
+  border-radius: 30px;
+  cursor: pointer;
+}
